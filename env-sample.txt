@@ -1,0 +1,4 @@
+# Put into .env
+OPENAPI_KEY=<TODO>
+ANTHROPIC_KEY=<TODO>
+
